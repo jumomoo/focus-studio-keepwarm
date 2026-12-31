@@ -2,7 +2,7 @@ name: keepwarm
 
 on:
   schedule:
-    cron: "*/4 * * * *"
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
